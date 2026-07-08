@@ -1,0 +1,40 @@
+# Keep the production image clean and free of dev/VCS material.
+
+# Version control & this build's own files
+.git
+.gitignore
+.dockerignore
+Dockerfile
+
+# Local DDEV development environment (dev-only; never deployed)
+.ddev/
+
+# Local env / secrets — production uses runtime env vars, not files
+.env
+.env.*
+
+# CLI-only build helper (not needed at runtime) + dev extras
+zip.php
+gitScript
+howlerEXAMPLE.js
+EXTRA/
+test_results.JSON
+
+# Build artifacts (also gitignored)
+*.zip
+*.wav
+
+# Docs
+*.md
+README*
+
+# OS / editor junk (Finder metadata, AppleDouble resource forks, swap files)
+.DS_Store
+.DS_Store?
+**/.DS_Store
+._*
+**/._*
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
